@@ -30,7 +30,7 @@ function Board({ xIsNext, squares, onPlay }) {
     status = 'Next player: ' + (xIsNext ? 'X' : 'O');
   }
 
-  // --- NEW LOOP LOGIC ---
+  //NEW LOOP LOGIC
   const boardSize = 3;
   let boardRows = [];
 
